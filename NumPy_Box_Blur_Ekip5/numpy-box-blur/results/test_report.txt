@@ -1,0 +1,12 @@
+test_constant_image (test_box_blur.TestBoxBlur.test_constant_image) ... ok
+test_hand_calculation (test_box_blur.TestBoxBlur.test_hand_calculation) ... ok
+test_identity (test_box_blur.TestBoxBlur.test_identity) ... ok
+test_invalid_image (test_box_blur.TestBoxBlur.test_invalid_image) ... ok
+test_invalid_kernel (test_box_blur.TestBoxBlur.test_invalid_kernel) ... ok
+test_methods_agree (test_box_blur.TestBoxBlur.test_methods_agree) ... ok
+test_rgb_channels_independent (test_box_blur.TestBoxBlur.test_rgb_channels_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.015s
+
+OK
